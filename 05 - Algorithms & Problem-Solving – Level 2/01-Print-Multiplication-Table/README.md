@@ -7,4 +7,4 @@ Generates a formatted multiplication table from `1` to `10` with row/column head
 * **My Output:** ![My Multiplication Table](my-output.png)
 
 ## Files
-* `main.cpp` — C++ solution using nested loops and clean formatting
+* [main.cpp](main.cpp) — C++ solution using nested loops and clean formatting
