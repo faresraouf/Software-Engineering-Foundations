@@ -10,5 +10,5 @@ Write a C++ program that reads a positive integer `N` and prints all prime numbe
 ![Problem](./problem.png)
 
 ## Files
-- `main.cpp` — C++ solution
+- [main.cpp](./main.cpp) — C++ solution
 - `problem.png` — Problem statement image
