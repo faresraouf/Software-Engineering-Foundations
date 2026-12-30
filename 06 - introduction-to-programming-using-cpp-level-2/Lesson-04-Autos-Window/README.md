@@ -1,4 +1,4 @@
-# Autos Window
+# Lesson 04 - Autos Window
 
 Automatically displays variables from the current and previous statements while debugging in Visual Studio, showing each variable's **Name**, **Value**, and **Type** in real time.
 
